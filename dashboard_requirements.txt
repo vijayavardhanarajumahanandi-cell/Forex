@@ -1,0 +1,8 @@
+streamlit
+plotly
+MetaTrader5
+pandas
+numpy
+xgboost
+scikit-learn
+streamlit-autorefresh
